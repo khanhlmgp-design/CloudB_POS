@@ -1,0 +1,2 @@
+# CloudB_POS_v1.0.0
+APP CLOUD B POS
